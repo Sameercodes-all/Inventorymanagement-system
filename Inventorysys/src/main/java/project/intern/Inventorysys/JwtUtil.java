@@ -12,7 +12,7 @@ import java.util.function.Function;
 @Component
 public class JwtUtil {
 
-    private final String SECRET_KEY = "mysecretkey12345"; // use strong secret in production
+    private final String SECRET_KEY = "mysecretkey12345nfjekfnejwnfjwfbjfbjwefbjefbjewbewj"; // use strong secret in production
     private final long JWT_EXPIRATION = 1000 * 60 * 60 * 10; // 10 hours
 
     // Extract username (email)
